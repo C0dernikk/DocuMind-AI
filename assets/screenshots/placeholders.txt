@@ -1,0 +1,6 @@
+Add your application screenshots here!
+We recommend capturing:
+1. upload_empty_state.png - Showing the initial dashboard and empty sidebar.
+2. indexing_progress.png - Showing PDFs being drag-and-dropped and indexed.
+3. active_qa_chat.png - Showing an active conversational QA chat window.
+4. reference_citations.png - Showing the citations, page references, and similarity match badges.
